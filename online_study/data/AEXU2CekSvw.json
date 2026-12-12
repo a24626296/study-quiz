@@ -1,0 +1,95 @@
+{
+  "subject": "家政運作與日常程序 - Aayu and Pihu 系統概論",
+  "mc_questions": [
+    {
+      "zh_question": "根據 Aayu 系統的運行邏輯,系統進入「緊急清理程序 (Cleaning Procedure)」的主要觸發條件為何?",
+      "zh_options": [
+        "(A) 母親的例行性檢查",
+        "(B) 巧克力供應中斷",
+        "(C) 父親即將抵達 (Dad is coming)",
+        "(D) Pihu 完成化妝作業"
+      ],
+      "en_question": "According to the operational logic of the Aayu system, what is the primary triggering event for the 'Emergency Cleaning Procedure'?",
+      "en_options": [
+        "(A) Mother's routine inspection",
+        "(B) Chocolate supply interruption",
+        "(C) Dad's imminent arrival",
+        "(D) Pihu completing her makeup routine"
+      ],
+      "answer": "C",
+      "explanation": "系統在 03:22 偵測到外部權威單位 (Dad) 即將抵達,為了避免因環境配置不合規 (Messy room) 導致處分 (Scolding),必須立即執行環境復原程序。",
+      "timestamp": "03:22"
+    },
+    {
+      "zh_question": "在該系統資源管理 (Resource Management) 中,Aayu 的主要能源需求 (Operational Demand) 集中在何種物資?",
+      "zh_options": [
+        "(A) 化妝品 (Makeup Items)",
+        "(B) 巧克力 (Chocolate)",
+        "(C) 學習教材 (Study Materials)",
+        "(D) 玩具總動員 (Toys)"
+      ],
+      "en_question": "In the system's Resource Management, what specific commodity constitutes Aayu's primary operational demand?",
+      "en_options": [
+        "(A) Makeup Items",
+        "(B) Chocolate",
+        "(C) Study Materials",
+        "(D) Toys"
+      ],
+      "answer": "B",
+      "explanation": "音訊多次提到 Aayu 從早到晚對巧克力有持續性的需求 (Demand for chocolate),這是該個體維持正常運作的核心指標。",
+      "timestamp": "00:22"
+    },
+    {
+      "zh_question": "關於該系統的後勤支援與監視 (Surveillance),攝影機後方的操作員角色由誰擔任?",
+      "zh_options": [
+        "(A) 外部維修承包商",
+        "(B) 父親 (Father)",
+        "(C) 姊姊 (Pihu)",
+        "(D) 母親 (Mother)"
+      ],
+      "en_question": "Regarding the system's logistical support and surveillance, who performs the role of the camera operator behind the scenes?",
+      "en_options": [
+        "(A) External maintenance contractor",
+        "(B) Father",
+        "(C) Pihu",
+        "(D) Mother"
+      ],
+      "answer": "D",
+      "explanation": "根據 02:54 的敘述,隱藏在感測器(攝影機)後方進行作業監測與記錄的人員為母親。",
+      "timestamp": "02:54"
+    }
+  ],
+  "cloze_items": [
+    {
+      "cloze_text": "Aayu's operational requirement for {{c1::chocolate}} exists from early morning until bedtime.",
+      "zh_translation": "Aayu 對巧克力的運作需求從清晨持續到就寢時間。",
+      "explanation": "說明系統的持續性資源需求與運作限制。",
+      "tags": "Operational-Demand",
+      "timestamp": "00:25"
+    },
+    {
+      "cloze_text": "When the household environment becomes untidy, the management (Mom) will issue a {{c1::scolding}}.",
+      "zh_translation": "當居家環境變得凌亂時,管理層(媽媽)會給予訓斥處分。",
+      "explanation": "描述系統偏離標準配置時的懲罰邏輯。",
+      "tags": "Compliance",
+      "timestamp": "03:05"
+    },
+    {
+      "cloze_text": "The primary routine maintenance performed by Pihu involves continuous {{c1::makeup}} applications.",
+      "zh_translation": "Pihu 執行的主要例行維護作業包括持續性的化妝程序。",
+      "explanation": "界定 Pihu 系統的主要作業行為模式。",
+      "tags": "Routine-Operation",
+      "timestamp": "01:54"
+    },
+    {
+      "cloze_text": "To avoid negative consequences before Dad's arrival, the room must be {{c1::cleaned up}}.",
+      "zh_translation": "為了避免在父親抵達前產生負面後果,房間必須完成清理。",
+      "explanation": "強調在關鍵檢查點(父親抵達)前的環境配置復原作業。",
+      "tags": "Standard-Procedure",
+      "timestamp": "03:26"
+    }
+  ],
+  "video_id": "AEXU2CekSvw",
+  "url": "https://www.youtube.com/watch?v=AEXU2CekSvw",
+  "has_transcript": false
+}
